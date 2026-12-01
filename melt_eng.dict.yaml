@@ -1,0 +1,12 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 挂载英文输入方案的词库
+#
+
+---
+name: melt_eng
+version: "2023-05-09"
+import_tables:
+  - en_dicts/en_full   # 大英文词库（约 9 万词，含中文注释）
+...

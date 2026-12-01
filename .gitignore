@@ -1,0 +1,10 @@
+# 编译产物
+build/
+
+# Rime 用户个人数据
+*.userdb/
+user.yaml
+installation.yaml
+
+# 个人自定义补丁（用户本地覆盖用）
+*.custom.yaml

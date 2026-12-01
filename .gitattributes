@@ -1,0 +1,6 @@
+# 二进制词典：禁止换行转换与文本 diff
+*.ocd2 binary
+*.db binary
+
+# 其余文本统一换行处理
+* text=auto
