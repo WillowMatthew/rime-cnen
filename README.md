@@ -1,3 +1,5 @@
+[English](README.en.md) | 简体中文
+
 # rime-cnen
 
 基于 [Rime](https://rime.im/)（小狼毫 Weasel / 鼠须管 Squirrel）的**中英对照输入法**配置。
